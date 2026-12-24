@@ -1,0 +1,10 @@
+council/**
+scripts/**
+assets/**
+.codegraph/**
+.git/**
+.gitignore
+**/*.md
+_scan.ps1
+la-brigade-royale-home.html
+la_brigade_royale_classical_french_haute_cuisine.html

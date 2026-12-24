@@ -1,0 +1,14 @@
+{
+  "commit": "<fill: git commit SHA of the code being deployed>",
+  "backupVerifiedAt": "<fill: ISO timestamp when the backup was verified>",
+  "backupEvidence": "<fill: backup file/folder and verification performed>",
+  "restoreTestedOn": "<fill: YYYY-MM-DD date the restore was actually tested>",
+  "restoreEvidence": "<fill: where the restore was tested and what was checked>",
+  "rollbackVersion": "<fill: Apps Script version number to redeploy if this fails>",
+  "secondKeyHolder": "<fill: name of the second key-holder>",
+  "breakGlassGoogleAccount": "<fill: Google account with break-glass access>",
+  "breakGlassAccessConfirmed": false,
+  "backupAlertOwner": "<fill: person who will see a backup failure alert>",
+  "backupAlertContact": "<fill: how that person is reached / paged>",
+  "backupAlertTestedOn": "<fill: YYYY-MM-DD when the alert path was tested>"
+}

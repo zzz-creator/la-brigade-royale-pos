@@ -1,0 +1,8 @@
+.codegraph/
+scripts/deploy-evidence.json
+
+# Local-only working material (not part of the app or tooling)
+council/
+_scan.ps1
+la-brigade-royale-home.html
+la_brigade_royale_classical_french_haute_cuisine.html
